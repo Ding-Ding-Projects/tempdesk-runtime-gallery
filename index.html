@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Reviewed TempDesk interface captures with source and image integrity details.">
+  <meta name="theme-color" content="#0b1715">
+  <title>TempDesk captures</title>
+  <link rel="stylesheet" href="assets/gallery.css">
+  <script src="assets/gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#gallery">Skip to captures</a>
+  <header class="site-header">
+    <p class="eyebrow">Product evidence</p>
+    <h1>TempDesk interface captures</h1>
+    <p class="lede">A reviewed collection of genuine application screens, each linked to its source revision and preserved image digest.</p>
+    <p class="provenance">15 inspected captures · source revisions are ancestors of <code>main</code> · image bytes are preserved unchanged</p>
+  </header>
+  <main id="gallery" class="shell">
+    <section class="controls" aria-labelledby="browse-title">
+      <h2 id="browse-title">Browse by task</h2>
+      <label class="search-label" for="search">Search captures</label>
+      <input id="search" type="search" autocomplete="off" placeholder="Try “settings” or “wording”">
+      <div id="filters" class="filters" role="group" aria-label="Filter captures by task">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All captures</button>
+        <button type="button" class="filter" data-filter="settings" aria-pressed="false">Settings</button>
+        <button type="button" class="filter" data-filter="wording" aria-pressed="false">Personal wording</button>
+        <button type="button" class="filter" data-filter="guides" aria-pressed="false">Guides and setup</button>
+      </div>
+      <p id="result-count" class="result-count" role="status" aria-live="polite">Loading capture inventory…</p>
+    </section>
+    <section id="capture-list" class="capture-grid" aria-label="Reviewed TempDesk captures"></section>
+    <noscript><p class="notice">Enable JavaScript to browse the capture inventory. The images remain available in the repository's captures folder.</p></noscript>
+    <section class="method" aria-labelledby="method-title">
+      <h2 id="method-title">How to read this gallery</h2>
+      <p>Each record names the application source revision, screen state, viewport, capture time, and SHA-256 digest. The digest identifies the exact PNG bytes shown here. Source links open the corresponding evidence record in the TempDesk source repository.</p>
+      <p>These images document specific historical builds. They do not claim that every shown state represents the latest application version or that an image alone proves the full workflow.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><a href="https://github.com/Ding-Ding-Projects/tempdesk-">TempDesk source repository</a><span>Reviewed evidence, with source details beside every image.</span></footer>
+</body>
+</html>
